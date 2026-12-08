@@ -1,0 +1,2172 @@
+{
+  "offices": [
+    {
+      "id": "office-hq-vte",
+      "code": "HQ-VTE",
+      "nameEn": "Head Office Vientiane",
+      "nameLo": "ສຳນັກງານໃຫຍ່ວຽງຈັນ",
+      "address": "Chanthabouly District, Vientiane Capital, Lao PDR",
+      "active": true,
+      "createdAt": "2026-02-11T09:00:00.000Z"
+    },
+    {
+      "id": "office-hsa-fa",
+      "code": "HSA-FA",
+      "nameEn": "Hongsa Fly Ash Business Office",
+      "nameLo": "ສຳນັກງານທຸລະກິດຂີ້ເທົ່າລອຍຫົງສາ",
+      "address": "Hongsa District, Xayaburi Province, Lao PDR",
+      "active": true,
+      "createdAt": "2026-02-11T09:00:00.000Z"
+    }
+  ],
+  "departments": [
+    {
+      "id": "dept-afa",
+      "code": "AFA",
+      "nameEn": "Accounting & Finance Administration",
+      "nameLo": "ພະແນກບໍລິຫານບັນຊີ-ການເງິນ",
+      "officeId": "office-hq-vte",
+      "retentionYears": 10,
+      "active": true,
+      "createdAt": "2026-02-11T09:00:00.000Z"
+    },
+    {
+      "id": "dept-bpl",
+      "code": "BPL",
+      "nameEn": "Business Planning",
+      "nameLo": "ພະແນກທຸລະກິດແຜນການ",
+      "officeId": "office-hq-vte",
+      "retentionYears": 7,
+      "active": true,
+      "createdAt": "2026-02-11T09:00:00.000Z"
+    },
+    {
+      "id": "dept-fab",
+      "code": "FAB",
+      "nameEn": "Fly Ash Business",
+      "nameLo": "ພະແນກທຸລະກິດຂີ້ເທົ່າລອຍ",
+      "officeId": "office-hsa-fa",
+      "retentionYears": 7,
+      "active": true,
+      "createdAt": "2026-02-11T09:00:00.000Z"
+    },
+    {
+      "id": "dept-dev",
+      "code": "DEV",
+      "nameEn": "Development",
+      "nameLo": "ພະແນກພັດທະນາ",
+      "officeId": "office-hq-vte",
+      "retentionYears": 7,
+      "active": true,
+      "createdAt": "2026-02-11T09:00:00.000Z"
+    },
+    {
+      "id": "dept-iau",
+      "code": "IAU",
+      "nameEn": "Internal Audit",
+      "nameLo": "ພະແນກກວດສອບພາຍໃນ",
+      "officeId": "office-hq-vte",
+      "retentionYears": 10,
+      "active": true,
+      "createdAt": "2026-02-11T09:00:00.000Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "user-admin",
+      "email": "admin@llhse.la",
+      "nameEn": "Somchai Vongphachanh",
+      "nameLo": "ສົມຊາຍ ວົງພະຈັນ",
+      "role": "super_admin",
+      "departmentId": "dept-dev",
+      "officeId": "office-hq-vte",
+      "titleEn": "System Administrator",
+      "titleLo": "ຜູ້ບໍລິຫານລະບົບ",
+      "mustChangePassword": false,
+      "totpEnabled": true,
+      "totpRequired": true,
+      "passwordHash": "d268fb3177a2aa31dace66311123f204:c2b914a6be3f73d1719ed802b889b30e88aa6bc0d835ad73315ca4db66453f2eee5ff2ec5e33e787b1c88451b43f82dea5cd80aac3dc8f12384b286e3f8a3347",
+      "encryptedTotpSecret": "72b0bd485be3452f5976af81:2af9ef2f04596b9b637e4db7cc854c82:adb643d779eab761f8598a9a744031a73558a1df",
+      "active": true,
+      "isDemo": true,
+      "singleSessionOnly": false,
+      "failedLoginCount": 0,
+      "lockedUntil": null,
+      "passwordChangedAt": "2026-11-18T09:00:00.000Z",
+      "lastLoginAt": "2026-12-07T09:00:00.000Z",
+      "preferredLanguage": "en",
+      "notificationPrefs": {
+        "inApp": true,
+        "email": true,
+        "push": false,
+        "digestMode": "instant"
+      },
+      "createdAt": "2026-05-22T09:00:00.000Z"
+    },
+    {
+      "id": "user-exec",
+      "email": "ceo@llhse.la",
+      "nameEn": "Dr. Khamphone Phommavong",
+      "nameLo": "ດຣ. ຄຳພອນ ພົມມະວົງ",
+      "role": "executive",
+      "departmentId": "dept-bpl",
+      "officeId": "office-hq-vte",
+      "titleEn": "Chief Executive Officer",
+      "titleLo": "ຜູ້ອຳນວຍການໃຫຍ່",
+      "mustChangePassword": false,
+      "totpEnabled": false,
+      "totpRequired": false,
+      "passwordHash": "d268fb3177a2aa31dace66311123f204:c2b914a6be3f73d1719ed802b889b30e88aa6bc0d835ad73315ca4db66453f2eee5ff2ec5e33e787b1c88451b43f82dea5cd80aac3dc8f12384b286e3f8a3347",
+      "active": true,
+      "isDemo": true,
+      "singleSessionOnly": false,
+      "failedLoginCount": 0,
+      "lockedUntil": null,
+      "passwordChangedAt": "2026-11-18T09:00:00.000Z",
+      "lastLoginAt": "2026-12-07T09:00:00.000Z",
+      "preferredLanguage": "en",
+      "notificationPrefs": {
+        "inApp": true,
+        "email": true,
+        "push": false,
+        "digestMode": "instant"
+      },
+      "createdAt": "2026-05-22T09:00:00.000Z"
+    },
+    {
+      "id": "user-head-afa",
+      "email": "head.afa@llhse.la",
+      "nameEn": "Bouapha Keomany",
+      "nameLo": "ບົວພາ ແກ້ວມະນີ",
+      "role": "dept_head",
+      "departmentId": "dept-afa",
+      "officeId": "office-hq-vte",
+      "titleEn": "Head of Accounting & Finance",
+      "titleLo": "ຫົວໜ້າພະແນກບັນຊີ-ການເງິນ",
+      "mustChangePassword": false,
+      "totpEnabled": true,
+      "totpRequired": true,
+      "passwordHash": "d268fb3177a2aa31dace66311123f204:c2b914a6be3f73d1719ed802b889b30e88aa6bc0d835ad73315ca4db66453f2eee5ff2ec5e33e787b1c88451b43f82dea5cd80aac3dc8f12384b286e3f8a3347",
+      "encryptedTotpSecret": "7e90ba62d04371817f23f473:0ce740016311e92349168a193e16e2c5:65c290c181507cdb666d14f3cb18b6275ef715db",
+      "active": true,
+      "isDemo": true,
+      "singleSessionOnly": false,
+      "failedLoginCount": 0,
+      "lockedUntil": null,
+      "passwordChangedAt": "2026-11-18T09:00:00.000Z",
+      "lastLoginAt": "2026-12-07T09:00:00.000Z",
+      "preferredLanguage": "en",
+      "notificationPrefs": {
+        "inApp": true,
+        "email": true,
+        "push": false,
+        "digestMode": "instant"
+      },
+      "createdAt": "2026-05-22T09:00:00.000Z"
+    },
+    {
+      "id": "user-deputy-afa",
+      "email": "deputy.afa@llhse.la",
+      "nameEn": "Sengchanh Inthavong",
+      "nameLo": "ແສງຈັນ ອິນທະວົງ",
+      "role": "deputy_head",
+      "departmentId": "dept-afa",
+      "officeId": "office-hq-vte",
+      "titleEn": "Deputy Head of Accounting & Finance",
+      "titleLo": "ຮອງຫົວໜ້າພະແນກບັນຊີ-ການເງິນ",
+      "mustChangePassword": false,
+      "totpEnabled": false,
+      "totpRequired": false,
+      "passwordHash": "d268fb3177a2aa31dace66311123f204:c2b914a6be3f73d1719ed802b889b30e88aa6bc0d835ad73315ca4db66453f2eee5ff2ec5e33e787b1c88451b43f82dea5cd80aac3dc8f12384b286e3f8a3347",
+      "active": true,
+      "isDemo": true,
+      "singleSessionOnly": false,
+      "failedLoginCount": 0,
+      "lockedUntil": null,
+      "passwordChangedAt": "2026-11-18T09:00:00.000Z",
+      "lastLoginAt": "2026-12-07T09:00:00.000Z",
+      "preferredLanguage": "en",
+      "notificationPrefs": {
+        "inApp": true,
+        "email": true,
+        "push": false,
+        "digestMode": "instant"
+      },
+      "createdAt": "2026-05-22T09:00:00.000Z"
+    },
+    {
+      "id": "user-clerk-afa",
+      "email": "clerk.afa@llhse.la",
+      "nameEn": "Noy Vilayphone",
+      "nameLo": "ນ້ອຍ ວິໄລພອນ",
+      "role": "clerk",
+      "departmentId": "dept-afa",
+      "officeId": "office-hq-vte",
+      "titleEn": "Document Clerk (AFA)",
+      "titleLo": "ພະນັກງານສາລະບານ (ບັນຊີ)",
+      "mustChangePassword": false,
+      "totpEnabled": false,
+      "totpRequired": false,
+      "passwordHash": "d268fb3177a2aa31dace66311123f204:c2b914a6be3f73d1719ed802b889b30e88aa6bc0d835ad73315ca4db66453f2eee5ff2ec5e33e787b1c88451b43f82dea5cd80aac3dc8f12384b286e3f8a3347",
+      "active": true,
+      "isDemo": true,
+      "singleSessionOnly": false,
+      "failedLoginCount": 0,
+      "lockedUntil": null,
+      "passwordChangedAt": "2026-11-18T09:00:00.000Z",
+      "lastLoginAt": "2026-12-07T09:00:00.000Z",
+      "preferredLanguage": "en",
+      "notificationPrefs": {
+        "inApp": true,
+        "email": true,
+        "push": false,
+        "digestMode": "instant"
+      },
+      "createdAt": "2026-05-22T09:00:00.000Z"
+    },
+    {
+      "id": "user-staff-afa",
+      "email": "staff.afa@llhse.la",
+      "nameEn": "Anousone Sayavong",
+      "nameLo": "ອະນຸສອນ ໄຊຍະວົງ",
+      "role": "staff",
+      "departmentId": "dept-afa",
+      "officeId": "office-hq-vte",
+      "titleEn": "Senior Accountant (AFA)",
+      "titleLo": "ວິຊາການບັນຊີ (ບັນຊີ)",
+      "mustChangePassword": false,
+      "totpEnabled": false,
+      "totpRequired": false,
+      "passwordHash": "d268fb3177a2aa31dace66311123f204:c2b914a6be3f73d1719ed802b889b30e88aa6bc0d835ad73315ca4db66453f2eee5ff2ec5e33e787b1c88451b43f82dea5cd80aac3dc8f12384b286e3f8a3347",
+      "active": true,
+      "isDemo": true,
+      "singleSessionOnly": false,
+      "failedLoginCount": 0,
+      "lockedUntil": null,
+      "passwordChangedAt": "2026-11-18T09:00:00.000Z",
+      "lastLoginAt": "2026-12-07T09:00:00.000Z",
+      "preferredLanguage": "en",
+      "notificationPrefs": {
+        "inApp": true,
+        "email": true,
+        "push": false,
+        "digestMode": "instant"
+      },
+      "createdAt": "2026-05-22T09:00:00.000Z"
+    },
+    {
+      "id": "user-head-fab",
+      "email": "head.fab@llhse.la",
+      "nameEn": "Vanhxay Chanthavong",
+      "nameLo": "ວັນໄຊ ຈັນທະວົງ",
+      "role": "dept_head",
+      "departmentId": "dept-fab",
+      "officeId": "office-hsa-fa",
+      "titleEn": "Head of Fly Ash Business (Hongsa)",
+      "titleLo": "ຫົວໜ້າພະແນກຂີ້ເທົ່າລອຍ (ຫົງສາ)",
+      "mustChangePassword": false,
+      "totpEnabled": false,
+      "totpRequired": true,
+      "passwordHash": "d268fb3177a2aa31dace66311123f204:c2b914a6be3f73d1719ed802b889b30e88aa6bc0d835ad73315ca4db66453f2eee5ff2ec5e33e787b1c88451b43f82dea5cd80aac3dc8f12384b286e3f8a3347",
+      "active": true,
+      "isDemo": true,
+      "singleSessionOnly": false,
+      "failedLoginCount": 0,
+      "lockedUntil": null,
+      "passwordChangedAt": "2026-11-18T09:00:00.000Z",
+      "lastLoginAt": "2026-12-07T09:00:00.000Z",
+      "preferredLanguage": "en",
+      "notificationPrefs": {
+        "inApp": true,
+        "email": true,
+        "push": false,
+        "digestMode": "instant"
+      },
+      "createdAt": "2026-05-22T09:00:00.000Z"
+    },
+    {
+      "id": "user-staff-fab",
+      "email": "staff.fab@llhse.la",
+      "nameEn": "Phetsamone Lattana",
+      "nameLo": "ເພັດສະໝອນ ລັດຕະນະ",
+      "role": "staff",
+      "departmentId": "dept-fab",
+      "officeId": "office-hsa-fa",
+      "titleEn": "Operations Specialist (Hongsa)",
+      "titleLo": "ວິຊາການປະຕິບັດງານ (ຫົງສາ)",
+      "mustChangePassword": false,
+      "totpEnabled": false,
+      "totpRequired": false,
+      "passwordHash": "d268fb3177a2aa31dace66311123f204:c2b914a6be3f73d1719ed802b889b30e88aa6bc0d835ad73315ca4db66453f2eee5ff2ec5e33e787b1c88451b43f82dea5cd80aac3dc8f12384b286e3f8a3347",
+      "active": true,
+      "isDemo": true,
+      "singleSessionOnly": false,
+      "failedLoginCount": 0,
+      "lockedUntil": null,
+      "passwordChangedAt": "2026-11-18T09:00:00.000Z",
+      "lastLoginAt": "2026-12-07T09:00:00.000Z",
+      "preferredLanguage": "en",
+      "notificationPrefs": {
+        "inApp": true,
+        "email": true,
+        "push": false,
+        "digestMode": "instant"
+      },
+      "createdAt": "2026-05-22T09:00:00.000Z"
+    },
+    {
+      "id": "user-staff-bpl",
+      "email": "staff.bpl@llhse.la",
+      "nameEn": "Dalavone Souliyavong",
+      "nameLo": "ດາລາວອນ ສຸລິຍະວົງ",
+      "role": "staff",
+      "departmentId": "dept-bpl",
+      "officeId": "office-hq-vte",
+      "titleEn": "Business Planning Analyst",
+      "titleLo": "ວິຊາການແຜນການທຸລະກິດ",
+      "mustChangePassword": true,
+      "totpEnabled": false,
+      "totpRequired": false,
+      "passwordHash": "d268fb3177a2aa31dace66311123f204:c2b914a6be3f73d1719ed802b889b30e88aa6bc0d835ad73315ca4db66453f2eee5ff2ec5e33e787b1c88451b43f82dea5cd80aac3dc8f12384b286e3f8a3347",
+      "active": true,
+      "isDemo": true,
+      "singleSessionOnly": false,
+      "failedLoginCount": 0,
+      "lockedUntil": null,
+      "passwordChangedAt": "2026-11-18T09:00:00.000Z",
+      "lastLoginAt": "2026-12-07T09:00:00.000Z",
+      "preferredLanguage": "en",
+      "notificationPrefs": {
+        "inApp": true,
+        "email": true,
+        "push": false,
+        "digestMode": "instant"
+      },
+      "createdAt": "2026-05-22T09:00:00.000Z"
+    },
+    {
+      "id": "user-head-dev",
+      "email": "head.dev@llhse.la",
+      "nameEn": "Ketsana Phengsavanh",
+      "nameLo": "ເກດສະໜາ ເພັງສະຫວັນ",
+      "role": "dept_head",
+      "departmentId": "dept-dev",
+      "officeId": "office-hq-vte",
+      "titleEn": "Head of Development",
+      "titleLo": "ຫົວໜ້າພະແນກພັດທະນາ",
+      "mustChangePassword": false,
+      "totpEnabled": false,
+      "totpRequired": true,
+      "passwordHash": "d268fb3177a2aa31dace66311123f204:c2b914a6be3f73d1719ed802b889b30e88aa6bc0d835ad73315ca4db66453f2eee5ff2ec5e33e787b1c88451b43f82dea5cd80aac3dc8f12384b286e3f8a3347",
+      "active": true,
+      "isDemo": true,
+      "singleSessionOnly": false,
+      "failedLoginCount": 0,
+      "lockedUntil": null,
+      "passwordChangedAt": "2026-11-18T09:00:00.000Z",
+      "lastLoginAt": "2026-12-07T09:00:00.000Z",
+      "preferredLanguage": "en",
+      "notificationPrefs": {
+        "inApp": true,
+        "email": true,
+        "push": false,
+        "digestMode": "instant"
+      },
+      "createdAt": "2026-05-22T09:00:00.000Z"
+    },
+    {
+      "id": "user-auditor-iau",
+      "email": "auditor.iau@llhse.la",
+      "nameEn": "Chanthala Sisouk",
+      "nameLo": "ຈັນທະລາ ສີສຸກ",
+      "role": "auditor",
+      "departmentId": "dept-iau",
+      "officeId": "office-hq-vte",
+      "titleEn": "Lead Internal Auditor",
+      "titleLo": "ຫົວໜ້າທີມກວດສອບພາຍໃນ",
+      "mustChangePassword": false,
+      "totpEnabled": false,
+      "totpRequired": false,
+      "passwordHash": "d268fb3177a2aa31dace66311123f204:c2b914a6be3f73d1719ed802b889b30e88aa6bc0d835ad73315ca4db66453f2eee5ff2ec5e33e787b1c88451b43f82dea5cd80aac3dc8f12384b286e3f8a3347",
+      "active": true,
+      "isDemo": true,
+      "singleSessionOnly": false,
+      "failedLoginCount": 0,
+      "lockedUntil": null,
+      "passwordChangedAt": "2026-11-18T09:00:00.000Z",
+      "lastLoginAt": "2026-12-07T09:00:00.000Z",
+      "preferredLanguage": "en",
+      "notificationPrefs": {
+        "inApp": true,
+        "email": true,
+        "push": false,
+        "digestMode": "instant"
+      },
+      "createdAt": "2026-05-22T09:00:00.000Z"
+    }
+  ],
+  "sessions": [],
+  "permissionMatrix": {
+    "super_admin": {
+      "dashboard": [
+        "view",
+        "create",
+        "edit",
+        "delete",
+        "export",
+        "admin"
+      ],
+      "incoming": [
+        "view",
+        "create",
+        "edit",
+        "delete",
+        "export",
+        "admin"
+      ],
+      "outgoing": [
+        "view",
+        "create",
+        "edit",
+        "delete",
+        "export",
+        "admin"
+      ],
+      "internal": [
+        "view",
+        "create",
+        "edit",
+        "delete",
+        "export",
+        "admin"
+      ],
+      "create": [
+        "view",
+        "create",
+        "edit",
+        "delete",
+        "export",
+        "admin"
+      ],
+      "workflow": [
+        "view",
+        "admin"
+      ],
+      "qr": [
+        "view",
+        "create",
+        "edit",
+        "delete",
+        "export",
+        "admin"
+      ],
+      "esign": [
+        "view"
+      ],
+      "reports": [
+        "view",
+        "create",
+        "edit",
+        "delete",
+        "export",
+        "admin"
+      ],
+      "archive": [
+        "view",
+        "create",
+        "edit",
+        "delete",
+        "export",
+        "admin"
+      ],
+      "notifications": [
+        "view",
+        "create",
+        "edit",
+        "delete",
+        "export",
+        "admin"
+      ],
+      "security": [
+        "view",
+        "create",
+        "edit",
+        "delete",
+        "export",
+        "admin"
+      ],
+      "login_monitor": [
+        "view",
+        "create",
+        "edit",
+        "delete",
+        "export",
+        "admin"
+      ],
+      "audit": [
+        "view",
+        "create",
+        "edit",
+        "delete",
+        "export",
+        "admin"
+      ],
+      "admin": [
+        "view",
+        "create",
+        "edit",
+        "delete",
+        "export",
+        "admin"
+      ],
+      "ai": [
+        "view",
+        "create",
+        "edit",
+        "delete",
+        "export",
+        "admin"
+      ],
+      "settings": [
+        "view",
+        "create",
+        "edit",
+        "delete",
+        "export",
+        "admin"
+      ]
+    },
+    "executive": {
+      "dashboard": [
+        "view",
+        "export"
+      ],
+      "incoming": [
+        "view",
+        "approve",
+        "export"
+      ],
+      "outgoing": [
+        "view",
+        "approve",
+        "export"
+      ],
+      "internal": [
+        "view",
+        "approve",
+        "export"
+      ],
+      "create": [],
+      "workflow": [
+        "view",
+        "approve"
+      ],
+      "qr": [
+        "view"
+      ],
+      "esign": [
+        "view",
+        "sign"
+      ],
+      "reports": [
+        "view",
+        "export"
+      ],
+      "archive": [
+        "view",
+        "export"
+      ],
+      "notifications": [
+        "view"
+      ],
+      "security": [
+        "view"
+      ],
+      "login_monitor": [],
+      "audit": [],
+      "admin": [],
+      "ai": [
+        "view"
+      ],
+      "settings": [
+        "view"
+      ]
+    },
+    "dept_head": {
+      "dashboard": [
+        "view",
+        "export"
+      ],
+      "incoming": [
+        "view",
+        "create",
+        "edit",
+        "approve",
+        "delete",
+        "share",
+        "export"
+      ],
+      "outgoing": [
+        "view",
+        "create",
+        "edit",
+        "approve",
+        "delete",
+        "share",
+        "export"
+      ],
+      "internal": [
+        "view",
+        "create",
+        "edit",
+        "approve",
+        "delete",
+        "share",
+        "export"
+      ],
+      "create": [
+        "view",
+        "create"
+      ],
+      "workflow": [
+        "view",
+        "approve",
+        "edit"
+      ],
+      "qr": [
+        "view",
+        "create"
+      ],
+      "esign": [
+        "view",
+        "sign"
+      ],
+      "reports": [
+        "view",
+        "export"
+      ],
+      "archive": [
+        "view",
+        "archive",
+        "export"
+      ],
+      "notifications": [
+        "view"
+      ],
+      "security": [
+        "view"
+      ],
+      "login_monitor": [],
+      "audit": [],
+      "admin": [],
+      "ai": [
+        "view"
+      ],
+      "settings": [
+        "view"
+      ]
+    },
+    "deputy_head": {
+      "dashboard": [
+        "view",
+        "export"
+      ],
+      "incoming": [
+        "view",
+        "create",
+        "edit",
+        "approve",
+        "share",
+        "export"
+      ],
+      "outgoing": [
+        "view",
+        "create",
+        "edit",
+        "approve",
+        "share",
+        "export"
+      ],
+      "internal": [
+        "view",
+        "create",
+        "edit",
+        "approve",
+        "share",
+        "export"
+      ],
+      "create": [
+        "view",
+        "create"
+      ],
+      "workflow": [
+        "view",
+        "approve"
+      ],
+      "qr": [
+        "view",
+        "create"
+      ],
+      "esign": [
+        "view",
+        "sign"
+      ],
+      "reports": [
+        "view",
+        "export"
+      ],
+      "archive": [
+        "view",
+        "archive"
+      ],
+      "notifications": [
+        "view"
+      ],
+      "security": [
+        "view"
+      ],
+      "login_monitor": [],
+      "audit": [],
+      "admin": [],
+      "ai": [
+        "view"
+      ],
+      "settings": [
+        "view"
+      ]
+    },
+    "clerk": {
+      "dashboard": [
+        "view"
+      ],
+      "incoming": [
+        "view",
+        "create",
+        "edit",
+        "share",
+        "export"
+      ],
+      "outgoing": [
+        "view",
+        "create",
+        "edit",
+        "share",
+        "export"
+      ],
+      "internal": [
+        "view",
+        "create",
+        "edit"
+      ],
+      "create": [
+        "view",
+        "create"
+      ],
+      "workflow": [
+        "view"
+      ],
+      "qr": [
+        "view",
+        "create"
+      ],
+      "esign": [],
+      "reports": [
+        "view",
+        "export"
+      ],
+      "archive": [
+        "view",
+        "archive"
+      ],
+      "notifications": [
+        "view"
+      ],
+      "security": [
+        "view"
+      ],
+      "login_monitor": [],
+      "audit": [],
+      "admin": [],
+      "ai": [
+        "view"
+      ],
+      "settings": [
+        "view"
+      ]
+    },
+    "staff": {
+      "dashboard": [
+        "view"
+      ],
+      "incoming": [
+        "view"
+      ],
+      "outgoing": [
+        "view",
+        "create"
+      ],
+      "internal": [
+        "view",
+        "create",
+        "edit"
+      ],
+      "create": [
+        "view",
+        "create"
+      ],
+      "workflow": [
+        "view"
+      ],
+      "qr": [
+        "view"
+      ],
+      "esign": [],
+      "reports": [
+        "view"
+      ],
+      "archive": [
+        "view"
+      ],
+      "notifications": [
+        "view"
+      ],
+      "security": [
+        "view"
+      ],
+      "login_monitor": [],
+      "audit": [],
+      "admin": [],
+      "ai": [
+        "view"
+      ],
+      "settings": [
+        "view"
+      ]
+    },
+    "auditor": {
+      "dashboard": [
+        "view",
+        "export"
+      ],
+      "incoming": [
+        "view"
+      ],
+      "outgoing": [
+        "view"
+      ],
+      "internal": [
+        "view"
+      ],
+      "create": [],
+      "workflow": [
+        "view"
+      ],
+      "qr": [
+        "view"
+      ],
+      "esign": [],
+      "reports": [
+        "view",
+        "export"
+      ],
+      "archive": [
+        "view"
+      ],
+      "notifications": [
+        "view"
+      ],
+      "security": [
+        "view"
+      ],
+      "login_monitor": [
+        "view"
+      ],
+      "audit": [
+        "view",
+        "export"
+      ],
+      "admin": [],
+      "ai": [],
+      "settings": [
+        "view"
+      ]
+    }
+  },
+  "documents": [
+    {
+      "id": "doc-afa-1",
+      "docNumber": "IN-AFA-2026-0001",
+      "type": "IN",
+      "departmentId": "dept-afa",
+      "officeId": "office-hq-vte",
+      "registrationDate": "2026-11-26",
+      "subjectLo": "ແຈ້ງການກວດກາອາກອນປະຈຳໄຕມາດທີ 4 ຈາກກະຊວງການເງິນ",
+      "subjectEn": "Ministry of Finance Q4 Tax Audit Directive",
+      "senderLo": "ກະຊວງການເງິນ ສປປ ລາວ",
+      "senderEn": "Ministry of Finance, Lao PDR",
+      "receiverLo": "ພະແນກບໍລິຫານບັນຊີ-ການເງິນ",
+      "receiverEn": "Accounting & Finance Administration (AFA)",
+      "contentLo": "ຂໍໃຫ້ສົ່ງໃບສະຫຼຸບບັນຊີ ແລະ ຕາຕະລາງລາຍຮັບຈາກການຂາຍໄຟຟ້າ ສຳລັບປີ 2026.",
+      "contentEn": "Requesting submission of reconciled ledger statements and power purchase revenue schedules for FY2026.",
+      "priority": "very_urgent",
+      "confidentiality": "confidential",
+      "category": "Finance & Tax",
+      "dueDate": "2026-12-13",
+      "amountLak": 4850000000,
+      "status": "in_review",
+      "ownerUserId": "user-clerk-afa",
+      "assignedToUserIds": [
+        "user-head-afa",
+        "user-deputy-afa"
+      ],
+      "attachments": [
+        {
+          "id": "att-doc-afa-1",
+          "name": "IN-AFA-2026-0001_Official_Scan.txt",
+          "mimeType": "text/plain",
+          "size": 110,
+          "sha256": "049264153eecce63283981f8abd0c9f155be4d090d65b17bd04b1f6f98317692",
+          "virusScanStatus": "clean",
+          "storagePath": "dept-afa/doc-afa-1/att-1.txt",
+          "uploadedBy": "user-clerk-afa",
+          "uploadedAt": "2026-11-26T09:00:00.000Z"
+        }
+      ],
+      "history": [
+        {
+          "id": "hist-doc-afa-1-1",
+          "action": "created",
+          "actorId": "user-clerk-afa",
+          "actorName": "Ministry of Finance, Lao PDR",
+          "timestamp": "2026-11-26T09:00:00.000Z",
+          "toStatus": "draft",
+          "note": "Document registered in E-Office LLHSE"
+        },
+        {
+          "id": "hist-doc-afa-1-2",
+          "action": "status_in_review",
+          "actorId": "user-clerk-afa",
+          "actorName": "Ministry of Finance, Lao PDR",
+          "timestamp": "2026-11-27T09:00:00.000Z",
+          "fromStatus": "draft",
+          "toStatus": "in_review",
+          "note": "Transitioned to in_review"
+        }
+      ],
+      "comments": [
+        {
+          "id": "cmt-doc-afa-1-1",
+          "authorId": "user-clerk-afa",
+          "authorName": "Ministry of Finance, Lao PDR",
+          "authorRole": "clerk",
+          "body": "Registered and queued for department verification.",
+          "mentions": [],
+          "createdAt": "2026-11-26T09:00:00.000Z"
+        }
+      ],
+      "relatedDocIds": [],
+      "sha256Hash": "e292f61f9a2a1b393d65e0b12496734ebd9d4b11a914b61a083fedb996caf3f2",
+      "qrToken": "8253bba34ea3633093fa36e7",
+      "signatures": [],
+      "workflowSteps": [
+        {
+          "id": "wf-doc-afa-1-1",
+          "order": 1,
+          "mode": "sequential",
+          "labelEn": "Deputy Head Review",
+          "labelLo": "ກວດກາໂດຍຮອງຫົວໜ້າພະແນກ",
+          "assigneeType": "role",
+          "assigneeRole": "deputy_head",
+          "slaHours": 24,
+          "dueAt": "2026-11-27T09:00:00.000Z",
+          "status": "approved",
+          "actedByUserId": "user-deputy-afa",
+          "actedAt": "2026-11-27T09:00:00.000Z"
+        },
+        {
+          "id": "wf-doc-afa-1-2",
+          "order": 2,
+          "mode": "sequential",
+          "labelEn": "Department Head Approval",
+          "labelLo": "ອະນຸມັດໂດຍຫົວໜ້າພະແນກ",
+          "assigneeType": "role",
+          "assigneeRole": "dept_head",
+          "slaHours": 48,
+          "dueAt": "2026-12-13T09:00:00.000Z",
+          "status": "active"
+        }
+      ],
+      "currentStepOrder": 2,
+      "softDeleted": false,
+      "createdAt": "2026-11-26T09:00:00.000Z",
+      "updatedAt": "2026-11-27T09:00:00.000Z"
+    },
+    {
+      "id": "doc-afa-2",
+      "docNumber": "OUT-AFA-2026-0001",
+      "type": "OUT",
+      "departmentId": "dept-afa",
+      "officeId": "office-hq-vte",
+      "registrationDate": "2026-11-13",
+      "subjectLo": "ໜັງສືແຈ້ງການເບີກຈ່າຍງົບປະມານລົງທຶນປະຈຳປີ",
+      "subjectEn": "Annual Capital Expenditure Disbursement Notice",
+      "senderLo": "ພະແນກບໍລິຫານບັນຊີ-ການເງິນ",
+      "senderEn": "Accounting & Finance Administration (AFA)",
+      "receiverLo": "ທະນາຄານການຄ້າຕ່າງປະເທດລາວ (BCEL)",
+      "receiverEn": "Banque Pour Le Commerce Exterieur Lao (BCEL)",
+      "contentLo": "ຄຳສັ່ງໂອນເງິນທີ່ໄດ້ຮັບອະນຸມັດ ສຳລັບບັນຊີສຳຮອງໂຄງລ່າງຂອງ ລລສ.",
+      "contentEn": "Authorized transfer instruction for LLHSE infrastructure reserve account settlement.",
+      "priority": "urgent",
+      "confidentiality": "internal",
+      "category": "Treasury & Banking",
+      "dueDate": "2026-12-05",
+      "amountLak": 1250000000,
+      "status": "approved",
+      "ownerUserId": "user-staff-afa",
+      "assignedToUserIds": [
+        "user-head-afa"
+      ],
+      "attachments": [
+        {
+          "id": "att-doc-afa-2",
+          "name": "OUT-AFA-2026-0001_Official_Scan.txt",
+          "mimeType": "text/plain",
+          "size": 110,
+          "sha256": "049264153eecce63283981f8abd0c9f155be4d090d65b17bd04b1f6f98317692",
+          "virusScanStatus": "clean",
+          "storagePath": "dept-afa/doc-afa-2/att-1.txt",
+          "uploadedBy": "user-staff-afa",
+          "uploadedAt": "2026-11-13T09:00:00.000Z"
+        }
+      ],
+      "history": [
+        {
+          "id": "hist-doc-afa-2-1",
+          "action": "created",
+          "actorId": "user-staff-afa",
+          "actorName": "Accounting & Finance Administration (AFA)",
+          "timestamp": "2026-11-13T09:00:00.000Z",
+          "toStatus": "draft",
+          "note": "Document registered in E-Office LLHSE"
+        },
+        {
+          "id": "hist-doc-afa-2-2",
+          "action": "status_approved",
+          "actorId": "user-staff-afa",
+          "actorName": "Accounting & Finance Administration (AFA)",
+          "timestamp": "2026-11-14T09:00:00.000Z",
+          "fromStatus": "draft",
+          "toStatus": "approved",
+          "note": "Transitioned to approved"
+        }
+      ],
+      "comments": [
+        {
+          "id": "cmt-doc-afa-2-1",
+          "authorId": "user-staff-afa",
+          "authorName": "Accounting & Finance Administration (AFA)",
+          "authorRole": "clerk",
+          "body": "Registered and queued for department verification.",
+          "mentions": [],
+          "createdAt": "2026-11-13T09:00:00.000Z"
+        }
+      ],
+      "relatedDocIds": [],
+      "sha256Hash": "a147ea09c14e02da93a07bad0315b82e9521494ad54980240146cdfc23192924",
+      "qrToken": "bb30f6d82e0bf35bb879db5a",
+      "signatures": [
+        {
+          "id": "sig-doc-afa-2",
+          "signerId": "user-head-afa",
+          "signerNameEn": "Bouapha Keomany",
+          "signerNameLo": "ບົວພາ ແກ້ວມະນີ",
+          "signerRole": "dept_head",
+          "signatureType": "type",
+          "signatureDataUrl": "Bouapha Keomany",
+          "stampApplied": true,
+          "position": {
+            "page": 1,
+            "x": 68,
+            "y": 78
+          },
+          "signedAt": "2026-11-14T09:00:00.000Z",
+          "twoFactorVerified": true,
+          "documentHashAtSign": "a147ea09c14e02da93a07bad0315b82e9521494ad54980240146cdfc23192924",
+          "certificateSerial": "LLHSE-CERT-OUT-AFA-2026-0001"
+        }
+      ],
+      "workflowSteps": [
+        {
+          "id": "wf-doc-afa-2-1",
+          "order": 1,
+          "mode": "sequential",
+          "labelEn": "Deputy Head Review",
+          "labelLo": "ກວດກາໂດຍຮອງຫົວໜ້າພະແນກ",
+          "assigneeType": "role",
+          "assigneeRole": "deputy_head",
+          "slaHours": 24,
+          "dueAt": "2026-11-14T09:00:00.000Z",
+          "status": "approved",
+          "actedByUserId": "user-deputy-afa",
+          "actedAt": "2026-11-14T09:00:00.000Z"
+        },
+        {
+          "id": "wf-doc-afa-2-2",
+          "order": 2,
+          "mode": "sequential",
+          "labelEn": "Department Head Approval",
+          "labelLo": "ອະນຸມັດໂດຍຫົວໜ້າພະແນກ",
+          "assigneeType": "role",
+          "assigneeRole": "dept_head",
+          "slaHours": 48,
+          "dueAt": "2026-12-05T09:00:00.000Z",
+          "status": "approved",
+          "actedByUserId": "user-head-afa",
+          "actedAt": "2026-11-14T09:00:00.000Z"
+        }
+      ],
+      "currentStepOrder": 1,
+      "softDeleted": false,
+      "createdAt": "2026-11-13T09:00:00.000Z",
+      "updatedAt": "2026-11-14T09:00:00.000Z"
+    },
+    {
+      "id": "doc-afa-3",
+      "docNumber": "INT-AFA-2026-0001",
+      "type": "INT",
+      "departmentId": "dept-afa",
+      "officeId": "office-hq-vte",
+      "registrationDate": "2026-10-24",
+      "subjectLo": "ການປັບປຸງນະໂຍບາຍບັນຊີພາຍໃນ — ຜັງບັນຊີ 2026",
+      "subjectEn": "Internal Accounting Policy Update — Chart of Accounts 2026",
+      "senderLo": "ອະນຸສອນ ໄຊຍະວົງ (ບັນຊີ)",
+      "senderEn": "Anousone Sayavong (AFA)",
+      "receiverLo": "ທຸກໜ່ວຍງານບັນຊີ (AFA)",
+      "receiverEn": "All Accounting Units (AFA)",
+      "contentLo": "ຄູ່ມືການປັບປຸງມາດຕະຖານບັນຊີສາກົນ ສຳລັບການຖືຮຸ້ນໂຄງການພະລັງງານ.",
+      "contentEn": "Updated IFRS alignment guidelines for hydro and thermal joint venture equity accounting.",
+      "priority": "normal",
+      "confidentiality": "internal",
+      "category": "Policy & Governance",
+      "dueDate": "2026-11-23",
+      "status": "archived",
+      "ownerUserId": "user-staff-afa",
+      "assignedToUserIds": [
+        "user-head-afa"
+      ],
+      "attachments": [
+        {
+          "id": "att-doc-afa-3",
+          "name": "INT-AFA-2026-0001_Official_Scan.txt",
+          "mimeType": "text/plain",
+          "size": 110,
+          "sha256": "049264153eecce63283981f8abd0c9f155be4d090d65b17bd04b1f6f98317692",
+          "virusScanStatus": "clean",
+          "storagePath": "dept-afa/doc-afa-3/att-1.txt",
+          "uploadedBy": "user-staff-afa",
+          "uploadedAt": "2026-10-24T09:00:00.000Z"
+        }
+      ],
+      "history": [
+        {
+          "id": "hist-doc-afa-3-1",
+          "action": "created",
+          "actorId": "user-staff-afa",
+          "actorName": "Anousone Sayavong (AFA)",
+          "timestamp": "2026-10-24T09:00:00.000Z",
+          "toStatus": "draft",
+          "note": "Document registered in E-Office LLHSE"
+        },
+        {
+          "id": "hist-doc-afa-3-2",
+          "action": "status_archived",
+          "actorId": "user-staff-afa",
+          "actorName": "Anousone Sayavong (AFA)",
+          "timestamp": "2026-10-26T09:00:00.000Z",
+          "fromStatus": "draft",
+          "toStatus": "archived",
+          "note": "Transitioned to archived"
+        }
+      ],
+      "comments": [
+        {
+          "id": "cmt-doc-afa-3-1",
+          "authorId": "user-staff-afa",
+          "authorName": "Anousone Sayavong (AFA)",
+          "authorRole": "clerk",
+          "body": "Registered and queued for department verification.",
+          "mentions": [],
+          "createdAt": "2026-10-24T09:00:00.000Z"
+        }
+      ],
+      "relatedDocIds": [],
+      "sha256Hash": "8b03e91d9e4fbc2639e2d72c2e0851054b99ba1f93bde868cf20cb88e239add7",
+      "qrToken": "df99fcb8233ec1e9f49013b4",
+      "signatures": [
+        {
+          "id": "sig-doc-afa-3",
+          "signerId": "user-head-afa",
+          "signerNameEn": "Bouapha Keomany",
+          "signerNameLo": "ບົວພາ ແກ້ວມະນີ",
+          "signerRole": "dept_head",
+          "signatureType": "type",
+          "signatureDataUrl": "Bouapha Keomany",
+          "stampApplied": true,
+          "position": {
+            "page": 1,
+            "x": 68,
+            "y": 78
+          },
+          "signedAt": "2026-10-26T09:00:00.000Z",
+          "twoFactorVerified": true,
+          "documentHashAtSign": "8b03e91d9e4fbc2639e2d72c2e0851054b99ba1f93bde868cf20cb88e239add7",
+          "certificateSerial": "LLHSE-CERT-INT-AFA-2026-0001"
+        }
+      ],
+      "workflowSteps": [
+        {
+          "id": "wf-doc-afa-3-1",
+          "order": 1,
+          "mode": "sequential",
+          "labelEn": "Deputy Head Review",
+          "labelLo": "ກວດກາໂດຍຮອງຫົວໜ້າພະແນກ",
+          "assigneeType": "role",
+          "assigneeRole": "deputy_head",
+          "slaHours": 24,
+          "dueAt": "2026-10-25T09:00:00.000Z",
+          "status": "approved",
+          "actedByUserId": "user-deputy-afa",
+          "actedAt": "2026-10-26T09:00:00.000Z"
+        },
+        {
+          "id": "wf-doc-afa-3-2",
+          "order": 2,
+          "mode": "sequential",
+          "labelEn": "Department Head Approval",
+          "labelLo": "ອະນຸມັດໂດຍຫົວໜ້າພະແນກ",
+          "assigneeType": "role",
+          "assigneeRole": "dept_head",
+          "slaHours": 48,
+          "dueAt": "2026-11-23T09:00:00.000Z",
+          "status": "approved",
+          "actedByUserId": "user-head-afa",
+          "actedAt": "2026-10-26T09:00:00.000Z"
+        }
+      ],
+      "currentStepOrder": 1,
+      "archivedAt": "2026-10-26T09:00:00.000Z",
+      "archiveFolder": "2026/INT/Policy & Governance",
+      "retentionUntil": "2036-12-31",
+      "softDeleted": false,
+      "createdAt": "2026-10-24T09:00:00.000Z",
+      "updatedAt": "2026-10-26T09:00:00.000Z"
+    },
+    {
+      "id": "doc-afa-4",
+      "docNumber": "IN-AFA-2026-0002",
+      "type": "IN",
+      "departmentId": "dept-afa",
+      "officeId": "office-hq-vte",
+      "registrationDate": "2026-11-30",
+      "subjectLo": "ໜັງສືຂໍຢັ້ງຢືນໃບເກັບເງິນຈາກຜູ້ກວດສອບພາຍນອກ",
+      "subjectEn": "External Auditor Invoice Verification Request",
+      "senderLo": "ບໍລິສັດ KPMG ລາວ ຈຳກັດ",
+      "senderEn": "KPMG Lao Co., Ltd.",
+      "receiverLo": "ພະແນກບໍລິຫານບັນຊີ-ການເງິນ",
+      "receiverEn": "Accounting & Finance Administration (AFA)",
+      "contentLo": "ກະລຸນາຢັ້ງຢືນຍອດຄົງເຫຼືອ ສຳລັບການກວດສອບໄຕມາດທີ 3.",
+      "contentEn": "Please verify balance confirmations for Q3 audit engagement.",
+      "priority": "urgent",
+      "confidentiality": "internal",
+      "category": "Finance & Tax",
+      "dueDate": "2026-12-06",
+      "amountLak": 320000000,
+      "status": "submitted",
+      "ownerUserId": "user-clerk-afa",
+      "assignedToUserIds": [
+        "user-deputy-afa"
+      ],
+      "attachments": [],
+      "history": [
+        {
+          "id": "hist-doc-afa-4-1",
+          "action": "created",
+          "actorId": "user-clerk-afa",
+          "actorName": "KPMG Lao Co., Ltd.",
+          "timestamp": "2026-11-30T09:00:00.000Z",
+          "toStatus": "draft",
+          "note": "Document registered in E-Office LLHSE"
+        },
+        {
+          "id": "hist-doc-afa-4-2",
+          "action": "status_submitted",
+          "actorId": "user-clerk-afa",
+          "actorName": "KPMG Lao Co., Ltd.",
+          "timestamp": "2026-12-01T09:00:00.000Z",
+          "fromStatus": "draft",
+          "toStatus": "submitted",
+          "note": "Transitioned to submitted"
+        }
+      ],
+      "comments": [
+        {
+          "id": "cmt-doc-afa-4-1",
+          "authorId": "user-clerk-afa",
+          "authorName": "KPMG Lao Co., Ltd.",
+          "authorRole": "clerk",
+          "body": "Registered and queued for department verification.",
+          "mentions": [],
+          "createdAt": "2026-11-30T09:00:00.000Z"
+        }
+      ],
+      "relatedDocIds": [],
+      "sha256Hash": "68daf3285efb5b035a276f6ab3a19302632f010c829dcf633e4a9c66849e792f",
+      "qrToken": "c5a99001d323a0626dee3a21",
+      "signatures": [],
+      "workflowSteps": [
+        {
+          "id": "wf-doc-afa-4-1",
+          "order": 1,
+          "mode": "sequential",
+          "labelEn": "Deputy Head Review",
+          "labelLo": "ກວດກາໂດຍຮອງຫົວໜ້າພະແນກ",
+          "assigneeType": "role",
+          "assigneeRole": "deputy_head",
+          "slaHours": 24,
+          "dueAt": "2026-12-01T09:00:00.000Z",
+          "status": "active"
+        },
+        {
+          "id": "wf-doc-afa-4-2",
+          "order": 2,
+          "mode": "sequential",
+          "labelEn": "Department Head Approval",
+          "labelLo": "ອະນຸມັດໂດຍຫົວໜ້າພະແນກ",
+          "assigneeType": "role",
+          "assigneeRole": "dept_head",
+          "slaHours": 48,
+          "dueAt": "2026-12-06T09:00:00.000Z",
+          "status": "pending"
+        }
+      ],
+      "currentStepOrder": 1,
+      "softDeleted": false,
+      "createdAt": "2026-11-30T09:00:00.000Z",
+      "updatedAt": "2026-12-01T09:00:00.000Z"
+    },
+    {
+      "id": "doc-fab-1",
+      "docNumber": "IN-FAB-2026-0001",
+      "type": "IN",
+      "departmentId": "dept-fab",
+      "officeId": "office-hsa-fa",
+      "registrationDate": "2026-11-28",
+      "subjectLo": "ຕາຕະລາງການຈັດສົ່ງຂີ້ເທົ່າລອຍໂຮງໄຟຟ້າຫົງສາ ໄຕມາດທີ 4",
+      "subjectEn": "Hongsa Power Plant Q4 Fly Ash Dispatch Schedule",
+      "senderLo": "ບໍລິສັດ ໄຟຟ້າຫົງສາ ຈຳກັດ",
+      "senderEn": "Hongsa Power Company (HPC)",
+      "receiverLo": "ພະແນກທຸລະກິດຂີ້ເທົ່າລອຍ",
+      "receiverEn": "Fly Ash Business Department (FAB)",
+      "contentLo": "ແຜນການຈັດສົ່ງຂີ້ເທົ່າລອຍປະຈຳວັນ 1,450 ໂຕນ ໃຫ້ໂຮງງານຊີມັງພາຍໃນປະເທດ.",
+      "contentEn": "Daily silo dispatch allocation of 1,450 metric tons for domestic cement plants.",
+      "priority": "urgent",
+      "confidentiality": "confidential",
+      "category": "Operations & Logistics",
+      "dueDate": "2026-12-12",
+      "amountLak": 890000000,
+      "status": "in_review",
+      "ownerUserId": "user-staff-fab",
+      "assignedToUserIds": [
+        "user-head-fab"
+      ],
+      "attachments": [
+        {
+          "id": "att-doc-fab-1",
+          "name": "IN-FAB-2026-0001_Official_Scan.txt",
+          "mimeType": "text/plain",
+          "size": 110,
+          "sha256": "049264153eecce63283981f8abd0c9f155be4d090d65b17bd04b1f6f98317692",
+          "virusScanStatus": "clean",
+          "storagePath": "dept-fab/doc-fab-1/att-1.txt",
+          "uploadedBy": "user-staff-fab",
+          "uploadedAt": "2026-11-28T09:00:00.000Z"
+        }
+      ],
+      "history": [
+        {
+          "id": "hist-doc-fab-1-1",
+          "action": "created",
+          "actorId": "user-staff-fab",
+          "actorName": "Hongsa Power Company (HPC)",
+          "timestamp": "2026-11-28T09:00:00.000Z",
+          "toStatus": "draft",
+          "note": "Document registered in E-Office LLHSE"
+        },
+        {
+          "id": "hist-doc-fab-1-2",
+          "action": "status_in_review",
+          "actorId": "user-staff-fab",
+          "actorName": "Hongsa Power Company (HPC)",
+          "timestamp": "2026-11-29T09:00:00.000Z",
+          "fromStatus": "draft",
+          "toStatus": "in_review",
+          "note": "Transitioned to in_review"
+        }
+      ],
+      "comments": [
+        {
+          "id": "cmt-doc-fab-1-1",
+          "authorId": "user-staff-fab",
+          "authorName": "Hongsa Power Company (HPC)",
+          "authorRole": "clerk",
+          "body": "Registered and queued for department verification.",
+          "mentions": [],
+          "createdAt": "2026-11-28T09:00:00.000Z"
+        }
+      ],
+      "relatedDocIds": [],
+      "sha256Hash": "c755ee20333e5371ec3b5133a24b7ed225dbc668941db1a064347c85c0c3a4d6",
+      "qrToken": "557ec77399947686b7fc6e4b",
+      "signatures": [],
+      "workflowSteps": [
+        {
+          "id": "wf-doc-fab-1-1",
+          "order": 1,
+          "mode": "sequential",
+          "labelEn": "Deputy Head Review",
+          "labelLo": "ກວດກາໂດຍຮອງຫົວໜ້າພະແນກ",
+          "assigneeType": "role",
+          "assigneeRole": "deputy_head",
+          "slaHours": 24,
+          "dueAt": "2026-11-29T09:00:00.000Z",
+          "status": "approved",
+          "actedByUserId": "user-deputy-afa",
+          "actedAt": "2026-11-29T09:00:00.000Z"
+        },
+        {
+          "id": "wf-doc-fab-1-2",
+          "order": 2,
+          "mode": "sequential",
+          "labelEn": "Department Head Approval",
+          "labelLo": "ອະນຸມັດໂດຍຫົວໜ້າພະແນກ",
+          "assigneeType": "role",
+          "assigneeRole": "dept_head",
+          "slaHours": 48,
+          "dueAt": "2026-12-12T09:00:00.000Z",
+          "status": "active"
+        }
+      ],
+      "currentStepOrder": 2,
+      "softDeleted": false,
+      "createdAt": "2026-11-28T09:00:00.000Z",
+      "updatedAt": "2026-11-29T09:00:00.000Z"
+    },
+    {
+      "id": "doc-fab-2",
+      "docNumber": "OUT-FAB-2026-0001",
+      "type": "OUT",
+      "departmentId": "dept-fab",
+      "officeId": "office-hsa-fa",
+      "registrationDate": "2026-11-19",
+      "subjectLo": "ການຕໍ່ສັນຍາສະໜອງຂີ້ເທົ່າລອຍ — ບໍລິສັດ ຊີມັງວຽງຈັນ",
+      "subjectEn": "Fly Ash Supply Contract Renewal — Vientiane Cement",
+      "senderLo": "ພະແນກທຸລະກິດຂີ້ເທົ່າລອຍ",
+      "senderEn": "Fly Ash Business Department (FAB)",
+      "receiverLo": "ບໍລິສັດ ຊີມັງວຽງຈັນ ຈຳກັດ",
+      "receiverEn": "Vientiane Cement Co., Ltd.",
+      "contentLo": "ສັນຍາສະໜອງຂີ້ເທົ່າລອຍ ປີ 2027 ພ້ອມອັດຕາຄ່າຂົນສົ່ງ ແລະ ມາດຕະຖານຄຸນນະພາບໃໝ່.",
+      "contentEn": "Executed 2027 supply agreement with updated transport tariff and quality specification.",
+      "priority": "normal",
+      "confidentiality": "internal",
+      "category": "Contracts & Procurement",
+      "dueDate": "2026-12-10",
+      "amountLak": 3400000000,
+      "status": "completed",
+      "ownerUserId": "user-head-fab",
+      "assignedToUserIds": [
+        "user-head-fab"
+      ],
+      "attachments": [],
+      "history": [
+        {
+          "id": "hist-doc-fab-2-1",
+          "action": "created",
+          "actorId": "user-head-fab",
+          "actorName": "Fly Ash Business Department (FAB)",
+          "timestamp": "2026-11-19T09:00:00.000Z",
+          "toStatus": "draft",
+          "note": "Document registered in E-Office LLHSE"
+        },
+        {
+          "id": "hist-doc-fab-2-2",
+          "action": "status_completed",
+          "actorId": "user-head-fab",
+          "actorName": "Fly Ash Business Department (FAB)",
+          "timestamp": "2026-11-21T09:00:00.000Z",
+          "fromStatus": "draft",
+          "toStatus": "completed",
+          "note": "Transitioned to completed"
+        }
+      ],
+      "comments": [
+        {
+          "id": "cmt-doc-fab-2-1",
+          "authorId": "user-head-fab",
+          "authorName": "Fly Ash Business Department (FAB)",
+          "authorRole": "clerk",
+          "body": "Registered and queued for department verification.",
+          "mentions": [],
+          "createdAt": "2026-11-19T09:00:00.000Z"
+        }
+      ],
+      "relatedDocIds": [],
+      "sha256Hash": "62c2c6abe7ca2f0520ab55138ea0b9530c39d4780871d4d880a249e17522bfd8",
+      "qrToken": "822556090b7bcf3fa58eca38",
+      "signatures": [
+        {
+          "id": "sig-doc-fab-2",
+          "signerId": "user-head-afa",
+          "signerNameEn": "Bouapha Keomany",
+          "signerNameLo": "ບົວພາ ແກ້ວມະນີ",
+          "signerRole": "dept_head",
+          "signatureType": "type",
+          "signatureDataUrl": "Bouapha Keomany",
+          "stampApplied": true,
+          "position": {
+            "page": 1,
+            "x": 68,
+            "y": 78
+          },
+          "signedAt": "2026-11-21T09:00:00.000Z",
+          "twoFactorVerified": true,
+          "documentHashAtSign": "62c2c6abe7ca2f0520ab55138ea0b9530c39d4780871d4d880a249e17522bfd8",
+          "certificateSerial": "LLHSE-CERT-OUT-FAB-2026-0001"
+        }
+      ],
+      "workflowSteps": [
+        {
+          "id": "wf-doc-fab-2-1",
+          "order": 1,
+          "mode": "sequential",
+          "labelEn": "Deputy Head Review",
+          "labelLo": "ກວດກາໂດຍຮອງຫົວໜ້າພະແນກ",
+          "assigneeType": "role",
+          "assigneeRole": "deputy_head",
+          "slaHours": 24,
+          "dueAt": "2026-11-20T09:00:00.000Z",
+          "status": "approved",
+          "actedByUserId": "user-deputy-afa",
+          "actedAt": "2026-11-21T09:00:00.000Z"
+        },
+        {
+          "id": "wf-doc-fab-2-2",
+          "order": 2,
+          "mode": "sequential",
+          "labelEn": "Department Head Approval",
+          "labelLo": "ອະນຸມັດໂດຍຫົວໜ້າພະແນກ",
+          "assigneeType": "role",
+          "assigneeRole": "dept_head",
+          "slaHours": 48,
+          "dueAt": "2026-12-10T09:00:00.000Z",
+          "status": "approved",
+          "actedByUserId": "user-head-afa",
+          "actedAt": "2026-11-21T09:00:00.000Z"
+        }
+      ],
+      "currentStepOrder": 1,
+      "softDeleted": false,
+      "createdAt": "2026-11-19T09:00:00.000Z",
+      "updatedAt": "2026-11-21T09:00:00.000Z"
+    },
+    {
+      "id": "doc-fab-3",
+      "docNumber": "INT-FAB-2026-0001",
+      "type": "INT",
+      "departmentId": "dept-fab",
+      "officeId": "office-hsa-fa",
+      "registrationDate": "2026-11-03",
+      "subjectLo": "ບົດບັນທຶກການກວດກາຄວາມປອດໄພໄຊໂລຫົງສາ",
+      "subjectEn": "Hongsa Silo Safety Inspection Log",
+      "senderLo": "ເພັດສະໝອນ ລັດຕະນະ (FAB)",
+      "senderEn": "Phetsamone Lattana (FAB)",
+      "receiverLo": "ທີມປະຕິບັດງານຂີ້ເທົ່າລອຍ",
+      "receiverEn": "Fly Ash Operations Team",
+      "contentLo": "ລາຍການກວດກາເຄື່ອງດູດຝຸ່ນ ແລະ ວາວຄວາມດັນປະຈຳເດືອນ.",
+      "contentEn": "Monthly dust collector and pressure valve inspection checklist.",
+      "priority": "normal",
+      "confidentiality": "internal",
+      "category": "Safety & HSE",
+      "dueDate": "2026-11-28",
+      "status": "archived",
+      "ownerUserId": "user-staff-fab",
+      "assignedToUserIds": [
+        "user-head-fab"
+      ],
+      "attachments": [],
+      "history": [
+        {
+          "id": "hist-doc-fab-3-1",
+          "action": "created",
+          "actorId": "user-staff-fab",
+          "actorName": "Phetsamone Lattana (FAB)",
+          "timestamp": "2026-11-03T09:00:00.000Z",
+          "toStatus": "draft",
+          "note": "Document registered in E-Office LLHSE"
+        },
+        {
+          "id": "hist-doc-fab-3-2",
+          "action": "status_archived",
+          "actorId": "user-staff-fab",
+          "actorName": "Phetsamone Lattana (FAB)",
+          "timestamp": "2026-11-05T09:00:00.000Z",
+          "fromStatus": "draft",
+          "toStatus": "archived",
+          "note": "Transitioned to archived"
+        }
+      ],
+      "comments": [
+        {
+          "id": "cmt-doc-fab-3-1",
+          "authorId": "user-staff-fab",
+          "authorName": "Phetsamone Lattana (FAB)",
+          "authorRole": "clerk",
+          "body": "Registered and queued for department verification.",
+          "mentions": [],
+          "createdAt": "2026-11-03T09:00:00.000Z"
+        }
+      ],
+      "relatedDocIds": [],
+      "sha256Hash": "094cd2101cd3df3dca15bc7eb5cf00b16f4af0a89651cfa2037c1cde8cbe907a",
+      "qrToken": "3459939677b8656b612f75ed",
+      "signatures": [],
+      "workflowSteps": [
+        {
+          "id": "wf-doc-fab-3-1",
+          "order": 1,
+          "mode": "sequential",
+          "labelEn": "Deputy Head Review",
+          "labelLo": "ກວດກາໂດຍຮອງຫົວໜ້າພະແນກ",
+          "assigneeType": "role",
+          "assigneeRole": "deputy_head",
+          "slaHours": 24,
+          "dueAt": "2026-11-04T09:00:00.000Z",
+          "status": "approved",
+          "actedByUserId": "user-deputy-afa",
+          "actedAt": "2026-11-05T09:00:00.000Z"
+        },
+        {
+          "id": "wf-doc-fab-3-2",
+          "order": 2,
+          "mode": "sequential",
+          "labelEn": "Department Head Approval",
+          "labelLo": "ອະນຸມັດໂດຍຫົວໜ້າພະແນກ",
+          "assigneeType": "role",
+          "assigneeRole": "dept_head",
+          "slaHours": 48,
+          "dueAt": "2026-11-28T09:00:00.000Z",
+          "status": "approved",
+          "actedByUserId": "user-head-afa",
+          "actedAt": "2026-11-05T09:00:00.000Z"
+        }
+      ],
+      "currentStepOrder": 1,
+      "archivedAt": "2026-11-05T09:00:00.000Z",
+      "archiveFolder": "2026/INT/Safety & HSE",
+      "retentionUntil": "2036-12-31",
+      "softDeleted": false,
+      "createdAt": "2026-11-03T09:00:00.000Z",
+      "updatedAt": "2026-11-05T09:00:00.000Z"
+    },
+    {
+      "id": "doc-bpl-1",
+      "docNumber": "INT-BPL-2026-0001",
+      "type": "INT",
+      "departmentId": "dept-bpl",
+      "officeId": "office-hq-vte",
+      "registrationDate": "2026-12-02",
+      "subjectLo": "ແຜນຍຸດທະສາດການລົງທຶນ ລລສ ປະຈຳປີ 2027",
+      "subjectEn": "LLHSE 2027 Strategic Investment Roadmap",
+      "senderLo": "ພະແນກທຸລະກິດແຜນການ",
+      "senderEn": "Business Planning Department (BPL)",
+      "receiverLo": "ຄະນະອຳນວຍການໃຫຍ່",
+      "receiverEn": "Executive Board (CEO)",
+      "contentLo": "ການຄາດຄະເນກະແສເງິນສົດ 5 ປີ ສຳລັບໂຄງການໄຊຍະບູລີ, ນ້ຳງຽບ 1 ແລະ ຫົງສາ.",
+      "contentEn": "Five-year equity cashflow forecast covering Xayaburi, Nam Ngiep 1, and Hongsa operations.",
+      "priority": "very_urgent",
+      "confidentiality": "secret",
+      "category": "Strategic Planning",
+      "dueDate": "2026-12-15",
+      "status": "in_review",
+      "ownerUserId": "user-staff-bpl",
+      "assignedToUserIds": [
+        "user-exec"
+      ],
+      "attachments": [],
+      "history": [
+        {
+          "id": "hist-doc-bpl-1-1",
+          "action": "created",
+          "actorId": "user-staff-bpl",
+          "actorName": "Business Planning Department (BPL)",
+          "timestamp": "2026-12-02T09:00:00.000Z",
+          "toStatus": "draft",
+          "note": "Document registered in E-Office LLHSE"
+        },
+        {
+          "id": "hist-doc-bpl-1-2",
+          "action": "status_in_review",
+          "actorId": "user-staff-bpl",
+          "actorName": "Business Planning Department (BPL)",
+          "timestamp": "2026-12-03T09:00:00.000Z",
+          "fromStatus": "draft",
+          "toStatus": "in_review",
+          "note": "Transitioned to in_review"
+        }
+      ],
+      "comments": [
+        {
+          "id": "cmt-doc-bpl-1-1",
+          "authorId": "user-staff-bpl",
+          "authorName": "Business Planning Department (BPL)",
+          "authorRole": "clerk",
+          "body": "Registered and queued for department verification.",
+          "mentions": [],
+          "createdAt": "2026-12-02T09:00:00.000Z"
+        }
+      ],
+      "relatedDocIds": [],
+      "sha256Hash": "cf80777aa5314eac7d59c86032d96ddeae01cf6059b25b52cd119659601de332",
+      "qrToken": "660e0a7e4236e3814eba7467",
+      "signatures": [],
+      "workflowSteps": [
+        {
+          "id": "wf-doc-bpl-1-1",
+          "order": 1,
+          "mode": "sequential",
+          "labelEn": "Deputy Head Review",
+          "labelLo": "ກວດກາໂດຍຮອງຫົວໜ້າພະແນກ",
+          "assigneeType": "role",
+          "assigneeRole": "deputy_head",
+          "slaHours": 24,
+          "dueAt": "2026-12-03T09:00:00.000Z",
+          "status": "approved",
+          "actedByUserId": "user-deputy-afa",
+          "actedAt": "2026-12-03T09:00:00.000Z"
+        },
+        {
+          "id": "wf-doc-bpl-1-2",
+          "order": 2,
+          "mode": "sequential",
+          "labelEn": "Department Head Approval",
+          "labelLo": "ອະນຸມັດໂດຍຫົວໜ້າພະແນກ",
+          "assigneeType": "role",
+          "assigneeRole": "dept_head",
+          "slaHours": 48,
+          "dueAt": "2026-12-15T09:00:00.000Z",
+          "status": "active"
+        }
+      ],
+      "currentStepOrder": 2,
+      "softDeleted": false,
+      "createdAt": "2026-12-02T09:00:00.000Z",
+      "updatedAt": "2026-12-03T09:00:00.000Z"
+    },
+    {
+      "id": "doc-dev-1",
+      "docNumber": "OUT-DEV-2026-0001",
+      "type": "OUT",
+      "departmentId": "dept-dev",
+      "officeId": "office-hq-vte",
+      "registrationDate": "2026-11-23",
+      "subjectLo": "ໜັງສືເຊີນປະມູນການສຶກສາຄວາມເປັນໄປໄດ້ໂຄງການພະລັງງານແສງອາທິດ",
+      "subjectEn": "Solar Hybrid Feasibility Study Tender Invitation",
+      "senderLo": "ພະແນກພັດທະນາ",
+      "senderEn": "Development Department (DEV)",
+      "receiverLo": "ບໍລິສັດທີ່ປຶກສາວິສະວະກຳ",
+      "receiverEn": "Registered Engineering Consultants",
+      "contentLo": "ຂໍເຊີນຍື່ນຂໍ້ສະເໜີດ້ານເຕັກນິກ ສຳລັບໂຄງການພະລັງງານແສງອາທິດ 50MW.",
+      "contentEn": "Request for technical proposals for 50MW hybrid solar integration.",
+      "priority": "normal",
+      "confidentiality": "public",
+      "category": "Project Development",
+      "dueDate": "2026-12-11",
+      "status": "completed",
+      "ownerUserId": "user-head-dev",
+      "assignedToUserIds": [
+        "user-head-dev"
+      ],
+      "attachments": [],
+      "history": [
+        {
+          "id": "hist-doc-dev-1-1",
+          "action": "created",
+          "actorId": "user-head-dev",
+          "actorName": "Development Department (DEV)",
+          "timestamp": "2026-11-23T09:00:00.000Z",
+          "toStatus": "draft",
+          "note": "Document registered in E-Office LLHSE"
+        },
+        {
+          "id": "hist-doc-dev-1-2",
+          "action": "status_completed",
+          "actorId": "user-head-dev",
+          "actorName": "Development Department (DEV)",
+          "timestamp": "2026-11-25T09:00:00.000Z",
+          "fromStatus": "draft",
+          "toStatus": "completed",
+          "note": "Transitioned to completed"
+        }
+      ],
+      "comments": [
+        {
+          "id": "cmt-doc-dev-1-1",
+          "authorId": "user-head-dev",
+          "authorName": "Development Department (DEV)",
+          "authorRole": "clerk",
+          "body": "Registered and queued for department verification.",
+          "mentions": [],
+          "createdAt": "2026-11-23T09:00:00.000Z"
+        }
+      ],
+      "relatedDocIds": [],
+      "sha256Hash": "1c198f6fffae31a9b85f208d037fae7a68df20e9b73516cc6f8660606fa89268",
+      "qrToken": "ea2744ec1fc9c9fcd4a55fb2",
+      "signatures": [],
+      "workflowSteps": [
+        {
+          "id": "wf-doc-dev-1-1",
+          "order": 1,
+          "mode": "sequential",
+          "labelEn": "Deputy Head Review",
+          "labelLo": "ກວດກາໂດຍຮອງຫົວໜ້າພະແນກ",
+          "assigneeType": "role",
+          "assigneeRole": "deputy_head",
+          "slaHours": 24,
+          "dueAt": "2026-11-24T09:00:00.000Z",
+          "status": "approved",
+          "actedByUserId": "user-deputy-afa",
+          "actedAt": "2026-11-25T09:00:00.000Z"
+        },
+        {
+          "id": "wf-doc-dev-1-2",
+          "order": 2,
+          "mode": "sequential",
+          "labelEn": "Department Head Approval",
+          "labelLo": "ອະນຸມັດໂດຍຫົວໜ້າພະແນກ",
+          "assigneeType": "role",
+          "assigneeRole": "dept_head",
+          "slaHours": 48,
+          "dueAt": "2026-12-11T09:00:00.000Z",
+          "status": "approved",
+          "actedByUserId": "user-head-afa",
+          "actedAt": "2026-11-25T09:00:00.000Z"
+        }
+      ],
+      "currentStepOrder": 1,
+      "softDeleted": false,
+      "createdAt": "2026-11-23T09:00:00.000Z",
+      "updatedAt": "2026-11-25T09:00:00.000Z"
+    },
+    {
+      "id": "doc-iau-1",
+      "docNumber": "INT-IAU-2026-0001",
+      "type": "INT",
+      "departmentId": "dept-iau",
+      "officeId": "office-hq-vte",
+      "registrationDate": "2026-12-04",
+      "subjectLo": "ການກວດສອບການປະຕິບັດຕາມລະບຽບ ແລະ ຄວາມປອດໄພລະບົບ E-Office ໄຕມາດ 4",
+      "subjectEn": "Q4 Cross-Department Compliance & E-Office Security Audit",
+      "senderLo": "ພະແນກກວດສອບພາຍໃນ",
+      "senderEn": "Internal Audit Department (IAU)",
+      "receiverLo": "ຄະນະອຳນວຍການ ແລະ ຫົວໜ້າພະແນກ",
+      "receiverEn": "Executive Board & Department Heads",
+      "contentLo": "ແຜນການກວດສອບປະຈຳໄຕມາດ ກ່ຽວກັບສິດການເຂົ້າເຖິງ, ເລກທີເອກະສານ ແລະ ການຈັດເກັບ.",
+      "contentEn": "Scheduled quarterly audit covering RBAC enforcement, document numbering, and retention compliance.",
+      "priority": "normal",
+      "confidentiality": "internal",
+      "category": "Audit & Compliance",
+      "dueDate": "2026-12-18",
+      "status": "submitted",
+      "ownerUserId": "user-auditor-iau",
+      "assignedToUserIds": [
+        "user-exec"
+      ],
+      "attachments": [],
+      "history": [
+        {
+          "id": "hist-doc-iau-1-1",
+          "action": "created",
+          "actorId": "user-auditor-iau",
+          "actorName": "Internal Audit Department (IAU)",
+          "timestamp": "2026-12-04T09:00:00.000Z",
+          "toStatus": "draft",
+          "note": "Document registered in E-Office LLHSE"
+        },
+        {
+          "id": "hist-doc-iau-1-2",
+          "action": "status_submitted",
+          "actorId": "user-auditor-iau",
+          "actorName": "Internal Audit Department (IAU)",
+          "timestamp": "2026-12-05T09:00:00.000Z",
+          "fromStatus": "draft",
+          "toStatus": "submitted",
+          "note": "Transitioned to submitted"
+        }
+      ],
+      "comments": [
+        {
+          "id": "cmt-doc-iau-1-1",
+          "authorId": "user-auditor-iau",
+          "authorName": "Internal Audit Department (IAU)",
+          "authorRole": "clerk",
+          "body": "Registered and queued for department verification.",
+          "mentions": [],
+          "createdAt": "2026-12-04T09:00:00.000Z"
+        }
+      ],
+      "relatedDocIds": [],
+      "sha256Hash": "edbe271b06327d6c9904ced8cc5777d69e3a9110314b13ec29119d678c2612f0",
+      "qrToken": "3999372232bc18d9d06945ec",
+      "signatures": [],
+      "workflowSteps": [
+        {
+          "id": "wf-doc-iau-1-1",
+          "order": 1,
+          "mode": "sequential",
+          "labelEn": "Deputy Head Review",
+          "labelLo": "ກວດກາໂດຍຮອງຫົວໜ້າພະແນກ",
+          "assigneeType": "role",
+          "assigneeRole": "deputy_head",
+          "slaHours": 24,
+          "dueAt": "2026-12-05T09:00:00.000Z",
+          "status": "active"
+        },
+        {
+          "id": "wf-doc-iau-1-2",
+          "order": 2,
+          "mode": "sequential",
+          "labelEn": "Department Head Approval",
+          "labelLo": "ອະນຸມັດໂດຍຫົວໜ້າພະແນກ",
+          "assigneeType": "role",
+          "assigneeRole": "dept_head",
+          "slaHours": 48,
+          "dueAt": "2026-12-18T09:00:00.000Z",
+          "status": "pending"
+        }
+      ],
+      "currentStepOrder": 1,
+      "softDeleted": false,
+      "createdAt": "2026-12-04T09:00:00.000Z",
+      "updatedAt": "2026-12-05T09:00:00.000Z"
+    }
+  ],
+  "counters": {
+    "IN-AFA-2026": 2,
+    "OUT-AFA-2026": 1,
+    "INT-AFA-2026": 1,
+    "IN-FAB-2026": 1,
+    "OUT-FAB-2026": 1,
+    "INT-FAB-2026": 1,
+    "INT-BPL-2026": 1,
+    "OUT-DEV-2026": 1,
+    "INT-IAU-2026": 1
+  },
+  "shares": [],
+  "breakGlassGrants": [],
+  "workflowTemplates": [
+    {
+      "id": "wft-afa-in",
+      "departmentId": "dept-afa",
+      "nameEn": "AFA Standard Approval Flow",
+      "nameLo": "ຂັ້ນຕອນອະນຸມັດມາດຕະຖານ ພະແນກບັນຊີ",
+      "documentType": "IN",
+      "updatedAt": "2026-11-08T09:00:00.000Z",
+      "steps": [
+        {
+          "order": 1,
+          "mode": "sequential",
+          "labelEn": "Deputy Head Verification",
+          "labelLo": "ກວດສອບໂດຍຮອງຫົວໜ້າພະແນກ",
+          "assigneeType": "role",
+          "assigneeRole": "deputy_head",
+          "slaHours": 24
+        },
+        {
+          "order": 2,
+          "mode": "sequential",
+          "labelEn": "Department Head Final Sign-off",
+          "labelLo": "ອະນຸມັດຂັ້ນສຸດທ້າຍໂດຍຫົວໜ້າພະແນກ",
+          "assigneeType": "role",
+          "assigneeRole": "dept_head",
+          "slaHours": 48
+        }
+      ]
+    },
+    {
+      "id": "wft-fab-out",
+      "departmentId": "dept-fab",
+      "nameEn": "FAB Hongsa Contract Approval",
+      "nameLo": "ຂັ້ນຕອນອະນຸມັດສັນຍາ ພະແນກຂີ້ເທົ່າລອຍ",
+      "documentType": "OUT",
+      "updatedAt": "2026-11-18T09:00:00.000Z",
+      "steps": [
+        {
+          "order": 1,
+          "mode": "sequential",
+          "labelEn": "FAB Department Head Review",
+          "labelLo": "ກວດສອບໂດຍຫົວໜ້າພະແນກຂີ້ເທົ່າລອຍ",
+          "assigneeType": "role",
+          "assigneeRole": "dept_head",
+          "slaHours": 24
+        },
+        {
+          "order": 2,
+          "mode": "parallel",
+          "labelEn": "Executive Endorsement",
+          "labelLo": "ຮັບຮອງໂດຍຜູ້ອຳນວຍການໃຫຍ່",
+          "assigneeType": "role",
+          "assigneeRole": "executive",
+          "slaHours": 72
+        }
+      ]
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "aud-seed-1",
+      "actorId": "user-admin",
+      "actorEmail": "admin@llhse.la",
+      "actorName": "Somchai Vongphachanh",
+      "actorRole": "super_admin",
+      "departmentId": "dept-dev",
+      "action": "system.seeded",
+      "targetType": "security",
+      "targetId": "llhse-eoffice",
+      "ip": "127.0.0.1",
+      "device": "System Bootstrap",
+      "timestamp": "2026-11-28T09:00:00.000Z",
+      "details": "Initialized E-Office LLHSE organization structure, 5 departments, 2 offices, and RBAC matrix."
+    }
+  ],
+  "loginEvents": [
+    {
+      "id": "le-1",
+      "userId": "user-head-afa",
+      "email": "head.afa@llhse.la",
+      "success": true,
+      "ip": "202.137.130.14",
+      "device": "Chrome 131 / Windows 11",
+      "location": "Vientiane HQ, LA",
+      "flags": [],
+      "timestamp": "2026-12-07T07:00:00.000Z"
+    },
+    {
+      "id": "le-2",
+      "userId": "user-head-fab",
+      "email": "head.fab@llhse.la",
+      "success": true,
+      "ip": "115.84.92.41",
+      "device": "Safari 18 / macOS",
+      "location": "Hongsa, Xayaburi, LA",
+      "flags": [
+        "new_device"
+      ],
+      "timestamp": "2026-12-08T06:00:00.000Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-1",
+      "userId": "user-head-afa",
+      "departmentId": "dept-afa",
+      "eventType": "document_assigned",
+      "titleEn": "Urgent Document Assigned",
+      "titleLo": "ມີເອກະສານດ່ວນມອບໝາຍໃຫ້ທ່ານ",
+      "messageEn": "IN-AFA-2026-0001 (Ministry of Finance Q4 Tax Audit Directive) is awaiting your approval.",
+      "messageLo": "IN-AFA-2026-0001 (ແຈ້ງການກວດກາອາກອນ) ກຳລັງລໍຖ້າການອະນຸມັດຈາກທ່ານ.",
+      "docId": "doc-afa-1",
+      "read": false,
+      "createdAt": "2026-12-08T08:00:00.000Z"
+    },
+    {
+      "id": "notif-2",
+      "userId": "user-admin",
+      "departmentId": "dept-dev",
+      "eventType": "login_new_device",
+      "titleEn": "New Device Sign-In Detected",
+      "titleLo": "ກວດພົບການເຂົ້າສູ່ລະບົບຈາກອຸປະກອນໃໝ່",
+      "messageEn": "head.fab@llhse.la signed in from Safari 18 / macOS in Hongsa, Xayaburi.",
+      "messageLo": "head.fab@llhse.la ເຂົ້າສູ່ລະບົບຈາກ Safari 18 / macOS ທີ່ຫົງສາ.",
+      "read": false,
+      "createdAt": "2026-12-08T06:00:00.000Z"
+    }
+  ],
+  "savedFilters": [],
+  "scheduledReports": [
+    {
+      "id": "sched-1",
+      "template": "monthly_report",
+      "cadence": "monthly",
+      "targetRoles": [
+        "executive",
+        "dept_head"
+      ],
+      "departmentId": "ALL",
+      "language": "lo",
+      "active": true,
+      "nextRunAt": "2026-12-23T09:00:00.000Z",
+      "createdBy": "user-admin"
+    },
+    {
+      "id": "sched-2",
+      "template": "overdue_sla",
+      "cadence": "weekly",
+      "targetRoles": [
+        "dept_head",
+        "auditor"
+      ],
+      "departmentId": "dept-afa",
+      "language": "en",
+      "active": true,
+      "nextRunAt": "2026-12-11T09:00:00.000Z",
+      "createdBy": "user-head-afa"
+    }
+  ],
+  "reportHistory": [
+    {
+      "id": "rep-seed-1",
+      "template": "monthly_report",
+      "titleEn": "Monthly Document Summary — November 2026",
+      "titleLo": "ບົດສະຫຼຸບເອກະສານປະຈຳເດືອນ — ພະຈິກ 2026",
+      "language": "en",
+      "departmentId": "ALL",
+      "period": "monthly",
+      "totalRows": 10,
+      "generatedBy": "user-exec",
+      "generatedAt": "2026-12-06T09:00:00.000Z",
+      "summary": {
+        "total": 10,
+        "inProgress": 4,
+        "pending": 4,
+        "overdue": 2,
+        "completed": 4
+      }
+    }
+  ],
+  "securityPolicy": {
+    "minPasswordLength": 10,
+    "passwordExpiryDays": 90,
+    "maxFailedAttempts": 5,
+    "lockoutMinutes": 15,
+    "idleTimeoutMinutes": 15,
+    "require2FAForAdminsHeads": true,
+    "ipAllowList": [],
+    "enforceSingleSessionDefault": false
+  },
+  "fileBlobs": {
+    "dept-afa/doc-afa-1/att-1.txt": "TEFPIEhPTERJTkcgU1RBVEUgRU5URVJQUklTRSAoTExIU0UpCk9mZmljaWFsIEVsZWN0cm9uaWMgRG9jdW1lbnQgQXR0YWNobWVudApWZXJpZmljYXRpb24gSW50ZWdyaXR5IENlcnRpZmllZC4=",
+    "dept-afa/doc-afa-2/att-1.txt": "TEFPIEhPTERJTkcgU1RBVEUgRU5URVJQUklTRSAoTExIU0UpCk9mZmljaWFsIEVsZWN0cm9uaWMgRG9jdW1lbnQgQXR0YWNobWVudApWZXJpZmljYXRpb24gSW50ZWdyaXR5IENlcnRpZmllZC4=",
+    "dept-afa/doc-afa-3/att-1.txt": "TEFPIEhPTERJTkcgU1RBVEUgRU5URVJQUklTRSAoTExIU0UpCk9mZmljaWFsIEVsZWN0cm9uaWMgRG9jdW1lbnQgQXR0YWNobWVudApWZXJpZmljYXRpb24gSW50ZWdyaXR5IENlcnRpZmllZC4=",
+    "dept-fab/doc-fab-1/att-1.txt": "TEFPIEhPTERJTkcgU1RBVEUgRU5URVJQUklTRSAoTExIU0UpCk9mZmljaWFsIEVsZWN0cm9uaWMgRG9jdW1lbnQgQXR0YWNobWVudApWZXJpZmljYXRpb24gSW50ZWdyaXR5IENlcnRpZmllZC4="
+  }
+}

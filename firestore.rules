@@ -1,0 +1,106 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+    function isSignedIn() {
+      return request.auth != null && request.auth.token.email_verified == true;
+    }
+    function userDoc() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid)).data;
+    }
+    function isUserActive() {
+      return isSignedIn() && exists(/databases/$(database)/documents/users/$(request.auth.uid)) && userDoc().active == true;
+    }
+    function isSuperAdmin() {
+      return isUserActive() && userDoc().role == 'super_admin';
+    }
+    function isAuditor() {
+      return isUserActive() && userDoc().role == 'auditor';
+    }
+    function isExecutive() {
+      return isUserActive() && userDoc().role == 'executive';
+    }
+    function inDepartment(departmentId) {
+      return isUserActive() && userDoc().departmentId == departmentId;
+    }
+    function hasValidShare(docId) {
+      return exists(/databases/$(database)/documents/shares/$(docId + '_' + userDoc().departmentId))
+        && get(/databases/$(database)/documents/shares/$(docId + '_' + userDoc().departmentId)).data.expiresAt > request.time;
+    }
+    function hasBreakGlass(docId) {
+      return isSuperAdmin()
+        && exists(/databases/$(database)/documents/breakGlassGrants/$(request.auth.uid + '_' + docId))
+        && get(/databases/$(database)/documents/breakGlassGrants/$(request.auth.uid + '_' + docId)).data.expiresAt > request.time;
+    }
+    function isValidDocumentPayload(data, departmentId) {
+      return data.keys().hasAll(['id', 'docNumber', 'type', 'departmentId', 'officeId', 'status', 'confidentiality', 'ownerUserId', 'sha256Hash'])
+        && data.departmentId == departmentId
+        && data.type in ['IN', 'OUT', 'INT']
+        && data.status in ['draft', 'submitted', 'in_review', 'approved', 'rejected', 'returned', 'completed', 'archived']
+        && data.confidentiality in ['public', 'internal', 'confidential', 'secret']
+        && data.sha256Hash is string && data.sha256Hash.size() == 64;
+    }
+
+    match /offices/{officeId} {
+      allow get, list: if isUserActive() && isValidId(officeId);
+      allow create, update, delete: if isSuperAdmin() && isValidId(officeId);
+    }
+
+    match /departments/{departmentId} {
+      allow get, list: if isUserActive() && isValidId(departmentId);
+      allow create, update, delete: if isSuperAdmin() && isValidId(departmentId);
+
+      // STRICT DEPARTMENT ISOLATION:
+      // Department users can ONLY read/query documents inside their own departmentId path,
+      // unless explicitly shared with non-expired ShareGrant, or Executive/Auditor (with audit).
+      // Super Admin cannot read confidential/secret content without active Break-Glass grant.
+      match /documents/{docId} {
+        allow get: if isValidId(departmentId) && isValidId(docId) && (
+          inDepartment(departmentId) ||
+          hasValidShare(docId) ||
+          isAuditor() ||
+          isExecutive() ||
+          (isSuperAdmin() && (
+            !(resource.data.confidentiality in ['confidential', 'secret']) || hasBreakGlass(docId)
+          ))
+        );
+        allow list: if isValidId(departmentId) && (
+          (inDepartment(departmentId) && resource.data.departmentId == userDoc().departmentId) ||
+          isAuditor() ||
+          isExecutive()
+        );
+        allow create: if isValidId(departmentId) && isValidId(docId)
+          && inDepartment(departmentId)
+          && request.resource.data.ownerUserId == request.auth.uid
+          && isValidDocumentPayload(request.resource.data, departmentId);
+        allow update: if isValidId(departmentId) && isValidId(docId)
+          && inDepartment(departmentId)
+          && resource.data.status != 'archived'
+          && request.resource.data.departmentId == resource.data.departmentId
+          && request.resource.data.ownerUserId == resource.data.ownerUserId
+          && isValidDocumentPayload(request.resource.data, departmentId);
+        allow delete: if false; // Soft-delete only with approval
+      }
+    }
+
+    match /users/{userId} {
+      allow get: if isValidId(userId) && (request.auth.uid == userId || isSuperAdmin() || isAuditor());
+      allow list: if isSuperAdmin() || isAuditor();
+      allow create, update: if isSuperAdmin() && isValidId(userId);
+      allow delete: if false;
+    }
+
+    match /auditLogs/{logId} {
+      allow get, list: if isSuperAdmin() || isAuditor();
+      allow create: if isUserActive() && request.resource.data.actorId == request.auth.uid;
+      allow update, delete: if false; // Immutable audit trail
+    }
+  }
+}

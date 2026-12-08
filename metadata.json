@@ -1,0 +1,6 @@
+{
+  "name": "E-Office — Version LLHSE",
+  "description": "Electronic Document Management System for Lao Holding State Enterprise (LLHSE) with bilingual Lao/English UI, department isolation, RBAC, workflow, QR verification, analytics, and AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

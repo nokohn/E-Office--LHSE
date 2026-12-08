@@ -1,0 +1,51 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-sans: 'Plus Jakarta Sans', 'Noto Sans Lao', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html {
+    font-family: var(--font-sans);
+  }
+
+  html[lang="lo"],
+  .font-lao {
+    font-family: 'Noto Sans Lao', 'Plus Jakarta Sans', sans-serif;
+    line-height: 1.75;
+  }
+
+  /* Ensure Lao tone marks & stacked vowels never clip */
+  html[lang="lo"] h1,
+  html[lang="lo"] h2,
+  html[lang="lo"] h3,
+  html[lang="lo"] p,
+  html[lang="lo"] span,
+  html[lang="lo"] button,
+  html[lang="lo"] input,
+  html[lang="lo"] select,
+  html[lang="lo"] textarea,
+  html[lang="lo"] td,
+  html[lang="lo"] th {
+    line-height: 1.65;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+}

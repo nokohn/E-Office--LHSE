@@ -1,0 +1,91 @@
+{
+  "entities": {
+    "Office": {
+      "title": "Office",
+      "description": "LLHSE physical office location",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "code": { "type": "string", "maxLength": 16 },
+        "nameEn": { "type": "string", "maxLength": 200 },
+        "nameLo": { "type": "string", "maxLength": 200 },
+        "active": { "type": "boolean" }
+      },
+      "required": ["id", "code", "nameEn", "nameLo", "active"]
+    },
+    "Department": {
+      "title": "Department",
+      "description": "LLHSE organizational department mapped to a primary office",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "code": { "type": "string", "maxLength": 16 },
+        "nameEn": { "type": "string", "maxLength": 200 },
+        "nameLo": { "type": "string", "maxLength": 200 },
+        "officeId": { "type": "string", "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "retentionYears": { "type": "integer" }
+      },
+      "required": ["id", "code", "nameEn", "nameLo", "officeId"]
+    },
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated LLHSE user assigned to one department and one office",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "email": { "type": "string", "format": "email", "maxLength": 200 },
+        "role": {
+          "type": "string",
+          "enum": ["super_admin", "executive", "dept_head", "deputy_head", "clerk", "staff", "auditor"]
+        },
+        "departmentId": { "type": "string", "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "officeId": { "type": "string", "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "active": { "type": "boolean" }
+      },
+      "required": ["uid", "email", "role", "departmentId", "officeId", "active"]
+    },
+    "DocumentRecord": {
+      "title": "DocumentRecord",
+      "description": "Department-isolated electronic document record",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "docNumber": { "type": "string", "maxLength": 40, "pattern": "^(IN|OUT|INT)-[A-Z]+-[0-9]{4}-[0-9]{4}$" },
+        "type": { "type": "string", "enum": ["IN", "OUT", "INT"] },
+        "departmentId": { "type": "string", "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "officeId": { "type": "string", "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "subjectEn": { "type": "string", "maxLength": 300 },
+        "subjectLo": { "type": "string", "maxLength": 300 },
+        "status": {
+          "type": "string",
+          "enum": ["draft", "submitted", "in_review", "approved", "rejected", "returned", "completed", "archived"]
+        },
+        "confidentiality": {
+          "type": "string",
+          "enum": ["public", "internal", "confidential", "secret"]
+        },
+        "ownerUserId": { "type": "string", "maxLength": 128 },
+        "sha256Hash": { "type": "string", "maxLength": 64 }
+      },
+      "required": ["id", "docNumber", "type", "departmentId", "officeId", "status", "confidentiality", "ownerUserId", "sha256Hash"]
+    }
+  },
+  "firestore": {
+    "/offices/{officeId}": {
+      "schema": { "$ref": "#/entities/Office" },
+      "description": "LLHSE Offices"
+    },
+    "/departments/{departmentId}": {
+      "schema": { "$ref": "#/entities/Department" },
+      "description": "LLHSE Departments"
+    },
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "User RBAC & department assignment"
+    },
+    "/departments/{departmentId}/documents/{docId}": {
+      "schema": { "$ref": "#/entities/DocumentRecord" },
+      "description": "Strictly isolated department document collection"
+    }
+  }
+}
